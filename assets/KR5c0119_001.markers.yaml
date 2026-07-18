@@ -563,6 +563,7 @@ markers:
       ', id: KR5c0119_krp_001-bkkkrnewl122}
   - {type: line-break, offset: 2175, content: '', id: KR5c0119_WYG_001-7b06}
   - {type: punctuation, offset: 2188, content: (, id: KR5c0119_krp_001-bkkpn1}
+  - {type: voice, offset: 2188, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 2189, content: /, id: KR5c0119_krp_001-bkkpn2}
   - {type: punctuation, offset: 2190, content: ), id: KR5c0119_krp_001-bkkpn3}
   - {type: 'kr:newline', offset: 2197, content: '
@@ -574,9 +575,11 @@ markers:
       ', id: KR5c0119_krp_001-bkkkrnewl124}
   - {type: line-break, offset: 2218, content: '', id: KR5c0119_WYG_001-7b08}
   - {type: punctuation, offset: 2231, content: (, id: KR5c0119_krp_001-bkkpn4}
+  - {type: voice, offset: 2231, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 2232, content: /, id: KR5c0119_krp_001-bkkpn5}
   - {type: punctuation, offset: 2233, content: ), id: KR5c0119_krp_001-bkkpn6}
   - {type: punctuation, offset: 2234, content: (, id: KR5c0119_krp_001-bkkpn7}
+  - {type: voice, offset: 2234, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 2235, content: /, id: KR5c0119_krp_001-bkkpn8}
   - {type: punctuation, offset: 2236, content: ), id: KR5c0119_krp_001-bkkpn9}
   - {type: 'kr:newline', offset: 2241, content: '
@@ -593,6 +596,7 @@ markers:
       ', id: KR5c0119_krp_001-bkkkrnewl127}
   - {type: line-break, offset: 2262, content: '', id: KR5c0119_WYG_001-8a02}
   - {type: punctuation, offset: 2272, content: (, id: KR5c0119_krp_001-bkkpn10}
+  - {type: voice, offset: 2272, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 2273, content: /, id: KR5c0119_krp_001-bkkpn11}
   - {type: punctuation, offset: 2274, content: ), id: KR5c0119_krp_001-bkkpn12}
   - {type: 'kr:newline', offset: 2284, content: '
@@ -908,4 +912,4 @@ markers:
 
       ', id: KR5c0119_krp_001-bkkkrnewl197}
   back: []
-hash: sha256:63404da5a328ce97e85a82acbaddd35fa951f44dad3da37429a0704afb15abf3
+hash: sha256:2784453bfb1831e289eeb67b7e46711ae32e59d7818ef25d32f89bb74393762b

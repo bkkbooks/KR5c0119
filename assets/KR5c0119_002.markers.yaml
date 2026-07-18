@@ -332,6 +332,7 @@ markers:
       ', id: KR5c0119_krp_002-bkkkrnewl69}
   - {type: line-break, offset: 1117, content: '', id: KR5c0119_WYG_002-4b07}
   - {type: punctuation, offset: 1122, content: (, id: KR5c0119_krp_002-bkkpn1}
+  - {type: voice, offset: 1122, length: 13, name: note, id: n1}
   - {type: punctuation, offset: 1129, content: /, id: KR5c0119_krp_002-bkkpn2}
   - {type: punctuation, offset: 1135, content: ), id: KR5c0119_krp_002-bkkpn3}
   - {type: 'kr:newline', offset: 1144, content: '
@@ -340,6 +341,7 @@ markers:
   - {type: line-break, offset: 1144, content: '', id: KR5c0119_WYG_002-4b08}
   - {type: substitution, offset: 1157, original: 闇, replacement: 暗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17591}}
   - {type: punctuation, offset: 1164, content: (, id: KR5c0119_krp_002-bkkpn4}
+  - {type: voice, offset: 1164, length: 15, name: note, id: n2}
   - {type: punctuation, offset: 1165, content: /, id: KR5c0119_krp_002-bkkpn5}
   - {type: punctuation, offset: 1166, content: ), id: KR5c0119_krp_002-bkkpn6}
   - {type: 'kr:newline', offset: 1166, content: '
@@ -545,6 +547,7 @@ markers:
       ', id: KR5c0119_krp_002-bkkkrnewl110}
   - {type: line-break, offset: 1809, content: '', id: KR5c0119_WYG_002-7a03}
   - {type: punctuation, offset: 1824, content: (, id: KR5c0119_krp_002-bkkpn10}
+  - {type: voice, offset: 1824, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 1828, content: /, id: KR5c0119_krp_002-bkkpn11}
   - {type: punctuation, offset: 1831, content: ), id: KR5c0119_krp_002-bkkpn12}
   - {type: 'kr:newline', offset: 1833, content: '
@@ -617,6 +620,7 @@ markers:
   - {type: substitution, offset: 2068, original: 脩, replacement: 修, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16957}}
   - {type: substitution, offset: 2070, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
   - {type: punctuation, offset: 2071, content: (, id: KR5c0119_krp_002-bkkpn13}
+  - {type: voice, offset: 2071, length: 6, name: note, id: n4}
   - {type: punctuation, offset: 2073, content: /, id: KR5c0119_krp_002-bkkpn14}
   - {type: punctuation, offset: 2075, content: ), id: KR5c0119_krp_002-bkkpn15}
   - {type: 'kr:newline', offset: 2075, content: '
@@ -1066,6 +1070,7 @@ markers:
       ', id: KR5c0119_krp_002-bkkkrnewl216}
   - {type: line-break, offset: 3563, content: '', id: KR5c0119_WYG_002-13a01}
   - {type: punctuation, offset: 3571, content: (, id: KR5c0119_krp_002-bkkpn19}
+  - {type: voice, offset: 3571, length: 8, name: note, id: n5}
   - {type: punctuation, offset: 3575, content: /, id: KR5c0119_krp_002-bkkpn20}
   - {type: punctuation, offset: 3579, content: ), id: KR5c0119_krp_002-bkkpn21}
   - {type: 'kr:newline', offset: 3588, content: '
@@ -1078,6 +1083,7 @@ markers:
       ', id: KR5c0119_krp_002-bkkkrnewl218}
   - {type: line-break, offset: 3610, content: '', id: KR5c0119_WYG_002-13a03}
   - {type: punctuation, offset: 3613, content: (, id: KR5c0119_krp_002-bkkpn22}
+  - {type: voice, offset: 3613, length: 8, name: note, id: n6}
   - {type: punctuation, offset: 3617, content: /, id: KR5c0119_krp_002-bkkpn23}
   - {type: punctuation, offset: 3621, content: ), id: KR5c0119_krp_002-bkkpn24}
   - {type: substitution, offset: 3622, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
@@ -1651,4 +1657,4 @@ markers:
 
       ', id: KR5c0119_krp_002-bkkkrnewl341}
   back: []
-hash: sha256:81b0d805f5876382733d9f5acf1405465e704a5592064d7057a268797d5d42a1
+hash: sha256:7df4e2d794ebe6186ea82f216ad0b7c4a4fc48886e49f93e9500075b07c42b70
